@@ -1,0 +1,44 @@
+# Flask and Web
+flask==3.0.0
+flask-cors==4.0.0
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.5
+flask-jwt-extended==4.5.3
+flask-mail==0.9.1
+gunicorn==21.2.0
+
+# Database
+# psycopg2-binary==2.9.9  # Commented out for Windows dev - use SQLite
+sqlalchemy==2.0.40
+
+# Environment
+python-dotenv==1.0.0
+
+# API and HTTP
+requests==2.31.0
+httpx==0.25.2
+
+# Image Processing
+Pillow==11.0.0
+
+# OCR and AI
+groq==0.4.2
+google-generativeai==0.3.1
+
+# Instagram Scraping
+instaloader==4.15
+selenium==4.15.0
+webdriver-manager==4.0.1
+
+# Email
+resend==0.8.0
+
+# Utilities
+tqdm==4.66.1
+python-dateutil==2.8.2
+bcrypt==4.1.2
+cryptography==41.0.7
+
+# Production
+redis==5.0.1
+celery==5.3.4

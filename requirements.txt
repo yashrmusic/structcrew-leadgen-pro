@@ -1,0 +1,38 @@
+# Core Dependencies
+python-dotenv==1.0.0
+requests==2.31.0
+tqdm==4.66.1
+Pillow==11.0.0
+
+# Web Scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+undetected-chromedriver>=3.5.4
+instaloader>=4.10
+
+# OCR
+pytesseract==0.3.10
+anthropic==0.37.0
+google-generativeai==0.3.1
+playwright==1.48.0
+
+# NLP & Email Extraction
+spacy==3.7.2
+email-validator==2.1.0
+phonenumbers==8.13.26
+
+# Data Management
+pandas==2.1.3
+openpyxl==3.1.2
+psycopg2-binary==2.9.10
+
+# Email Sending
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.110.0
+
+# Utilities
+colorama==0.4.6
+python-dateutil==2.8.2
+schedule==1.2.0
